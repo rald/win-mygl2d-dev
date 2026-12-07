@@ -12,7 +12,8 @@
 #include <stdbool.h>
 #include <stdio.h>
 #include <string.h>
-#include <GL/glfw.h>
+
+#include "glfw.h"
 
 #ifndef M_PI
 #define M_PI 3.14159265358979323846

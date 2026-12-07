@@ -1,8 +1,8 @@
 #include <stdio.h>
 #include <math.h>
 #include <stdbool.h>
-#include <GL/glfw.h>
 
+#include "glfw.h"
 #include "gl2d.h"
 
 #define SCREEN_WIDTH  640
@@ -89,7 +89,7 @@ static void draw_page_primitives(int frame)
     /* Ellipses */
     glPrint(330, 170, "glEllipse & glEllipseFilled:", GL2D_RGBA(200, 200, 200, 255));
     glEllipse(400, 255, 55, 25, frame % 360, GL2D_RGBA(255, 100, 255, 255));
-    glEllipseFilled(535, 255, 45, 22, (-frame * 2) % 360, GL2D_RGBA(80, 220, 255, 255));
+	glEllipseFilled(535, 255, 45, 22, (-frame * 2) % 360, GL2D_RGBA(80, 220, 255, 255));
 }
 
 static void draw_page_glow_and_blend(int frame)

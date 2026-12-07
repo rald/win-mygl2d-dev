@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <math.h>
-#include <GL/glfw.h>
 
+#include "glfw.h"
 #include "gl2d.h"
 
 #define GAME_TITLE "gl2d test"
